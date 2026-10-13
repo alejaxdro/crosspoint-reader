@@ -26,7 +26,11 @@ class MappedInputManager {
     ScreenLeft,
     ScreenRight,
     ScreenUp,
-    ScreenDown
+    ScreenDown,
+    ChildOne,
+    ChildTwo,
+    ChildThree,
+    ChildFour
   };
   enum class SwipeDir { None, Left, Right, Up, Down };
 

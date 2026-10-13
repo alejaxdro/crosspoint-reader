@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "prince",
+  "revision": 1,
+  "title": "Prince",
+  "art": "prince",
+  "pages": [
+    {
+      "text": "This is a prince.",
+      "scene": "hello"
+    },
+    {
+      "text": "He has a hat.",
+      "scene": "hat"
+    },
+    {
+      "text": "The wind tips his hat.",
+      "scene": "wind"
+    },
+    {
+      "text": "The hat is down here.",
+      "scene": "get-hat"
+    },
+    {
+      "text": "He can get his hat.",
+      "scene": "get-hat"
+    },
+    {
+      "text": "He likes his hat.",
+      "scene": "hat"
+    }
+  ]
+}

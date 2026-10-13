@@ -58,6 +58,15 @@ bool MappedInputManager::mapButton(const Button button, bool (HalGPIO::*fn)(uint
   const auto sideLayout = SETTINGS.sideButtonLayout;
 
   switch (button) {
+    // X3 front buttons, bottom to top with the button edge on the right.
+    case Button::ChildOne:
+      return (gpio.*fn)(HalGPIO::BTN_BACK);
+    case Button::ChildTwo:
+      return (gpio.*fn)(HalGPIO::BTN_CONFIRM);
+    case Button::ChildThree:
+      return (gpio.*fn)(HalGPIO::BTN_LEFT);
+    case Button::ChildFour:
+      return (gpio.*fn)(HalGPIO::BTN_RIGHT);
     case Button::Back:
       // Logical Back maps to user-configured front button.
       return (gpio.*fn)(SETTINGS.frontButtonBack);

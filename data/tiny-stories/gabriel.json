@@ -1,0 +1,8 @@
+{"version":1,"id":"gabriel","revision":1,"title":"Gabriel","art":"gabriel","pages":[
+{"text":"This is Gabriel.","scene":"hello"},
+{"text":"Gabriel has a ball.","scene":"ball"},
+{"text":"He can roll the ball.","scene":"roll"},
+{"text":"He can put it in a box.","scene":"box"},
+{"text":"He can sit with me.","scene":"friends"},
+{"text":"We like to play.","scene":"play"}
+]}

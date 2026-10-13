@@ -1,0 +1,11 @@
+add_executable(TinyReaderControlsTest ControlsTest.cpp)
+target_link_libraries(TinyReaderControlsTest PRIVATE crosspoint_test_common)
+add_test(NAME TinyReaderControlsTest COMMAND TinyReaderControlsTest)
+
+add_executable(TinyReaderShelfTest ShelfTest.cpp)
+target_link_libraries(TinyReaderShelfTest PRIVATE crosspoint_test_common)
+add_test(NAME TinyReaderShelfTest COMMAND TinyReaderShelfTest)
+
+add_executable(TinyReaderStoryTest StoryTest.cpp)
+target_link_libraries(TinyReaderStoryTest PRIVATE crosspoint_test_common)
+add_test(NAME TinyReaderStoryTest COMMAND TinyReaderStoryTest)

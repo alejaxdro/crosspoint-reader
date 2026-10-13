@@ -488,6 +488,14 @@ void SleepActivity::onEnter() {
   // so clear any inversion left over from a night-mode reader render.
   display.setInverted(false);
 
+  if (SETTINGS.childMode) {
+    renderer.setOrientation(GfxRenderer::LandscapeCounterClockwise);
+    renderer.clearScreen();
+    GUI.drawPopup(renderer, tr(STR_TINY_READER_MODE));
+    renderer.displayBuffer(HalDisplay::HALF_REFRESH);
+    return;
+  }
+
   const bool renderQuickResume =
       SETTINGS.sleepScreen == CrossPointSettings::SLEEP_SCREEN_MODE::QUICK_RESUME ||
       (fromTimeout &&

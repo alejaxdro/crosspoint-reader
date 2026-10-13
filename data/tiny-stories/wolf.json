@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "wolf",
+  "revision": 1,
+  "title": "Wolf",
+  "art": "wolf",
+  "pages": [
+    {
+      "text": "This is a wolf.",
+      "scene": "hello"
+    },
+    {
+      "text": "He has a mat.",
+      "scene": "mat"
+    },
+    {
+      "text": "He has a ball.",
+      "scene": "ball"
+    },
+    {
+      "text": "He can roll the ball.",
+      "scene": "roll"
+    },
+    {
+      "text": "The ball is in a box.",
+      "scene": "box"
+    },
+    {
+      "text": "He likes his ball.",
+      "scene": "ball"
+    }
+  ]
+}

@@ -100,6 +100,7 @@ class ActivityManager {
   // Note: if popActivity() on last activity on the stack, we will goHome()
   void popActivity();
 
+  bool prepareForSleep();
   bool preventAutoSleep() const;
   bool isReaderActivity() const;
   bool handleForcedRefresh();

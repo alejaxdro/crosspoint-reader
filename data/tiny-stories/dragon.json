@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "dragon",
+  "revision": 1,
+  "title": "Dragon",
+  "art": "dragon",
+  "pages": [
+    {
+      "text": "This is a dragon.",
+      "scene": "hello"
+    },
+    {
+      "text": "He has a ball.",
+      "scene": "ball"
+    },
+    {
+      "text": "The ball can roll.",
+      "scene": "roll"
+    },
+    {
+      "text": "He has a big box.",
+      "scene": "box"
+    },
+    {
+      "text": "The ball is in the box.",
+      "scene": "box"
+    },
+    {
+      "text": "He likes his ball.",
+      "scene": "ball"
+    }
+  ]
+}

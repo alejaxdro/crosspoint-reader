@@ -13,6 +13,7 @@
 #include "boot_sleep/BootActivity.h"
 #include "boot_sleep/SleepActivity.h"
 #include "browser/OpdsBookBrowserActivity.h"
+#include "child/TinyReaderActivity.h"
 #include "home/CrashActivity.h"
 #include "home/FileBrowserActivity.h"
 #include "home/HomeActivity.h"
@@ -257,6 +258,16 @@ void ActivityManager::goToFullScreenMessage(std::string message, EpdFontFamily::
 }
 
 void ActivityManager::goHome(HomeMenuItem initialMenuItem) {
+  if (SETTINGS.childMode) {
+    if (currentActivity && currentActivity->name == "TinyReader" && currentActivity->handleHomeGesture()) return;
+    auto activity = makeUniqueNoThrow<TinyReaderActivity>(renderer, mappedInput);
+    if (!activity) {
+      LOG_ERR("CHILD", "OOM: child activity");
+      return;
+    }
+    replaceActivity(std::move(activity));
+    return;
+  }
   if (initialMenuItem == HomeMenuItem::NONE && currentActivity) {
     const auto& activityName = currentActivity->name;
     if (activityName == "FileBrowser") {
@@ -392,3 +403,5 @@ void RenderLock::unlock() {
  *
  */
 bool RenderLock::peek() { return xQueuePeek(activityManager.renderingMutex, NULL, 0) != pdTRUE; };
+
+bool ActivityManager::prepareForSleep() { return !currentActivity || currentActivity->prepareForSleep(); }

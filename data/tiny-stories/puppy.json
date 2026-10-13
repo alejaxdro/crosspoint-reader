@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "puppy",
+  "revision": 2,
+  "title": "Scout",
+  "art": "puppy",
+  "pages": [
+    {
+      "text": "This is Scout.",
+      "scene": "hello"
+    },
+    {
+      "text": "Scout has a mat.",
+      "scene": "mat"
+    },
+    {
+      "text": "He can sit on it.",
+      "scene": "mat"
+    },
+    {
+      "text": "He sees a ball.",
+      "scene": "ball"
+    },
+    {
+      "text": "He can get the ball.",
+      "scene": "roll"
+    },
+    {
+      "text": "Now Scout can nap.",
+      "scene": "nap"
+    }
+  ]
+}

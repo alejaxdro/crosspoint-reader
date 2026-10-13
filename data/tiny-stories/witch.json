@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "witch",
+  "revision": 1,
+  "title": "Witch",
+  "art": "witch",
+  "pages": [
+    {
+      "text": "This is a witch.",
+      "scene": "hello"
+    },
+    {
+      "text": "She has a ball.",
+      "scene": "ball"
+    },
+    {
+      "text": "She can roll the ball.",
+      "scene": "roll"
+    },
+    {
+      "text": "She has a box.",
+      "scene": "box"
+    },
+    {
+      "text": "The ball is in the box.",
+      "scene": "box"
+    },
+    {
+      "text": "She likes to play.",
+      "scene": "ball"
+    }
+  ]
+}

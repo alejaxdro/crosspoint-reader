@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "kitten",
+  "revision": 1,
+  "title": "Kitten",
+  "art": "kitten",
+  "pages": [
+    {
+      "text": "This is a kitten.",
+      "scene": "hello"
+    },
+    {
+      "text": "She has a mat.",
+      "scene": "mat"
+    },
+    {
+      "text": "She sees a ball.",
+      "scene": "ball"
+    },
+    {
+      "text": "The ball can roll.",
+      "scene": "roll"
+    },
+    {
+      "text": "The ball is in a box.",
+      "scene": "box"
+    },
+    {
+      "text": "She likes the ball.",
+      "scene": "ball"
+    }
+  ]
+}

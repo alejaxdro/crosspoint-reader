@@ -6,6 +6,8 @@
 #include <string>
 #include <vector>
 
+#include "components/TinyReaderArt.h"
+
 class GfxRenderer;
 struct RecentBook;
 
@@ -213,6 +215,16 @@ constexpr ThemeMetrics values = {.batteryWidth = 15,
 class BaseTheme {
  public:
   virtual ~BaseTheme() = default;
+
+  // Child-mode covers share one allocation-free drawing path across themes.
+  void drawTinyStoryScene(const GfxRenderer& renderer, Rect bounds, TinyReaderArt art, uint8_t scene) const;
+  bool drawTinyStoryText(const GfxRenderer& renderer, Rect bounds, const char* text) const;
+  bool drawTinyStoryImage(const GfxRenderer& renderer, Rect bounds, const char* path) const;
+  void drawTinyReaderShelf(const GfxRenderer& renderer, Rect bounds) const;
+  void drawTinyReaderBook(const GfxRenderer& renderer, Rect bounds, const char* title, TinyReaderArt art, bool selected,
+                          const char* imagePath = nullptr) const;
+  void drawTinyReaderArt(const GfxRenderer& renderer, Rect bounds, TinyReaderArt art) const;
+  void drawTinyReaderLabel(const GfxRenderer& renderer, Rect bounds, const char* text, bool title = false) const;
 
   // Component drawing methods
   void drawProgressBar(const GfxRenderer& renderer, Rect rect, size_t current, size_t total) const;
